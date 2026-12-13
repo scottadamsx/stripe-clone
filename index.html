@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>stripe-clone | Lorem ipsum dolor sit amet</title>
+<meta name="description" content="A structural study clone of a payments homepage layout. All copy is lorem ipsum placeholder text.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 22 L28 10 L28 20 L4 32 Z' fill='%23635bff'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- ============ HERO / NAV ============ -->
+<header class="hero-wrap">
+  <div class="mesh" aria-hidden="true"></div>
+  <nav class="nav container">
+    <a class="wordmark" href="#">stripe-clone</a>
+    <ul class="nav-links">
+      <li><a href="#solutions">Lorem <span class="chev"></span></a></li>
+      <li><a href="#scale">Ipsum <span class="chev"></span></a></li>
+      <li><a href="#developers">Dolor <span class="chev"></span></a></li>
+      <li><a href="#stories">Sit <span class="chev"></span></a></li>
+      <li><a href="#cta">Amet</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="nav-signin" href="#cta">Lorem in <span class="arrow">&rarr;</span></a>
+      <a class="btn btn-white" href="#cta">Lorem now <span class="arrow">&rarr;</span></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#solutions">Lorem</a><a href="#scale">Ipsum</a><a href="#developers">Dolor</a>
+    <a href="#stories">Sit</a><a href="#cta">Amet</a><a href="#cta">Lorem in</a>
+  </div>
+
+  <section class="hero container">
+    <div class="hero-copy">
+      <h1>Lorem ipsum dolor sit amet consectetur.</h1>
+      <p class="hero-sub">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim.</p>
+      <form class="hero-form" id="heroForm">
+        <input type="email" placeholder="Lorem@ipsum.com" aria-label="Email address">
+        <button class="btn btn-navy" type="submit">Lorem now <span class="arrow">&rarr;</span></button>
+      </form>
+      <p class="hero-note" id="heroNote"></p>
+    </div>
+
+    <!-- Dashboard mockup, drawn in CSS/SVG -->
+    <div class="dash" aria-hidden="true">
+      <div class="dash-side">
+        <div class="dash-logo"></div>
+        <span class="dash-nav active"></span><span class="dash-nav"></span><span class="dash-nav"></span>
+        <span class="dash-nav"></span><span class="dash-nav"></span><span class="dash-nav short"></span>
+      </div>
+      <div class="dash-main">
+        <div class="dash-top"><span class="dash-search"></span><span class="dash-avatar"></span></div>
+        <div class="dash-stats">
+          <div><label>Lorem ipsum</label><strong>$1,248,392</strong><em class="up">+18.2%</em></div>
+          <div><label>Dolor sit</label><strong>$842,109</strong><em class="up">+9.4%</em></div>
+          <div><label>Amet elit</label><strong>99.999%</strong><em class="up">+0.01%</em></div>
+        </div>
+        <svg class="dash-chart" viewBox="0 0 520 150" preserveAspectRatio="none">
+          <defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#635bff" stop-opacity=".28"/><stop offset="1" stop-color="#635bff" stop-opacity="0"/>
+          </linearGradient></defs>
+          <path d="M0,128 C60,118 90,96 140,100 C190,104 220,72 275,78 C330,84 360,44 420,40 C465,37 495,22 520,14 L520,150 L0,150 Z" fill="url(#fill)"/>
+          <path d="M0,128 C60,118 90,96 140,100 C190,104 220,72 275,78 C330,84 360,44 420,40 C465,37 495,22 520,14" fill="none" stroke="#635bff" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="420" cy="40" r="5" fill="#fff" stroke="#635bff" stroke-width="3"/>
+        </svg>
+        <div class="dash-rows">
+          <div><span class="dot purple"></span><span class="bar w55"></span><span class="bar w20 right"></span></div>
+          <div><span class="dot cyan"></span><span class="bar w45"></span><span class="bar w16 right"></span></div>
+          <div><span class="dot pink"></span><span class="bar w62"></span><span class="bar w24 right"></span></div>
+        </div>
+      </div>
+      <div class="phone" aria-hidden="true">
+        <div class="phone-notch"></div>
+        <label>Lorem ipsum</label><strong>$249.00</strong>
+        <div class="phone-card"><span></span><span></span></div>
+        <div class="phone-btn">Lorem ipsum</div>
+        <div class="phone-btn ghost">Dolor sit amet</div>
+      </div>
+    </div>
+  </section>
+</header>
+
+<!-- ============ LOGO STRIP ============ -->
+<section class="logos container" aria-label="Customer logos">
+  <span class="logo l1">lorem</span><span class="logo l2">IPSUM</span><span class="logo l3">dolor&#8226;sit</span>
+  <span class="logo l4">amet&amp;co</span><span class="logo l5">ELIT</span><span class="logo l6">tempor</span>
+  <span class="logo l7">labore</span><span class="logo l8">magna</span>
+</section>
+
+<!-- ============ SOLUTIONS BENTO ============ -->
+<section class="section container" id="solutions">
+  <p class="eyebrow">Lorem ipsum</p>
+  <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+  <p class="lede">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
+
+  <div class="bento">
+    <article class="card card-wide tint-purple">
+      <div class="card-icon">&#9673;</div>
+      <h3>Lorem ipsum dolor</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+      <a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a>
+      <div class="mini-checkout" aria-hidden="true">
+        <div class="mc-row"><span class="bar w40 dark"></span><span class="bar w18"></span></div>
+        <div class="mc-field"></div><div class="mc-field half"></div>
+        <div class="mc-pay">Lorem ipsum</div>
+      </div>
+    </article>
+    <article class="card tint-cyan">
+      <div class="card-icon">&#8644;</div>
+      <h3>Dolor sit amet</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>
+      <a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a>
+      <div class="mini-bars" aria-hidden="true"><span style="height:38%"></span><span style="height:56%"></span><span style="height:47%"></span><span style="height:74%"></span><span style="height:92%"></span></div>
+    </article>
+    <article class="card tint-pink">
+      <div class="card-icon">&#8635;</div>
+      <h3>Consectetur elit</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>
+      <a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a>
+      <div class="mini-plan" aria-hidden="true"><strong>$49</strong><span>/ lorem</span><div class="bar w70"></div><div class="bar w55"></div></div>
+    </article>
+    <article class="card tint-orange">
+      <div class="card-icon">&#9635;</div>
+      <h3>Sed do eiusmod</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>
+      <a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a>
+      <div class="mini-terminal" aria-hidden="true"><div class="mt-screen">$128.40</div><div class="mt-pad"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </article>
+    <article class="card card-full tint-blue">
+      <div class="card-icon">&#11042;</div>
+      <h3>Tempor incididunt labore</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore.</p>
+      <a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a>
+      <div class="mini-flow" aria-hidden="true">
+        <span class="node">Lorem</span><i></i><span class="node hub">ipsum</span><i></i><span class="node">dolor</span><i></i><span class="node">sit</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="sessions">
+    <div>
+      <h3>Lorem ipsum dolor sit amet consectetur adipiscing.</h3>
+      <a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a>
+    </div>
+    <div class="sessions-art" aria-hidden="true"><span></span><span></span><span></span></div>
+  </div>
+</section>
+
+<!-- ============ GLOBAL SCALE ============ -->
+<section class="section band" id="scale">
+  <div class="container scale-grid">
+    <div>
+      <p class="eyebrow light">Lorem ipsum</p>
+      <h2 class="white">Lorem ipsum dolor sit amet.</h2>
+      <div class="stats">
+        <div><strong>135+</strong><p>Lorem ipsum dolor sit amet consectetur</p></div>
+        <div><strong>$1.9T</strong><p>Lorem ipsum dolor sit amet in 2025</p></div>
+        <div><strong>99.999%</strong><p>Lorem ipsum dolor sit amet elit</p></div>
+        <div><strong>200M+</strong><p>Lorem ipsum dolor sit amet adipiscing</p></div>
+      </div>
+    </div>
+    <svg class="globe" viewBox="0 0 420 420" aria-hidden="true">
+      <defs><radialGradient id="gg" cx="38%" cy="34%"><stop offset="0" stop-color="#7dd3fc"/><stop offset=".55" stop-color="#635bff"/><stop offset="1" stop-color="#1e1b4b"/></radialGradient></defs>
+      <circle cx="210" cy="210" r="178" fill="url(#gg)" opacity=".92"/>
+      <g fill="none" stroke="#ffffff" stroke-opacity=".35">
+        <ellipse cx="210" cy="210" rx="178" ry="62"/><ellipse cx="210" cy="210" rx="178" ry="124"/>
+        <ellipse cx="210" cy="210" rx="62" ry="178"/><ellipse cx="210" cy="210" rx="124" ry="178"/>
+        <line x1="32" y1="210" x2="388" y2="210"/><line x1="210" y1="32" x2="210" y2="388"/>
+      </g>
+      <g fill="#fde68a"><circle cx="128" cy="142" r="4"/><circle cx="238" cy="104" r="4"/><circle cx="312" cy="196" r="4"/><circle cx="196" cy="268" r="4"/><circle cx="282" cy="318" r="4"/><circle cx="104" cy="246" r="4"/></g>
+      <g fill="none" stroke="#fda4af" stroke-width="2" stroke-dasharray="5 6">
+        <path d="M128,142 Q190,64 238,104"/><path d="M238,104 Q300,132 312,196"/><path d="M128,142 Q150,222 196,268"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ ENTERPRISE ============ -->
+<section class="section container">
+  <p class="eyebrow">Lorem ipsum</p>
+  <h2>Lorem ipsum dolor sit amet.</h2>
+  <p class="lede">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+  <div class="ent-grid">
+    <article class="ent-card grad-a"><h3>Lorem</h3><div class="ent-stats"><div><strong>160</strong><p>lorem ipsum</p></div><div><strong>11K+</strong><p>dolor sit amet</p></div></div><p class="ent-products">Lorem ipsum<br>Dolor, Sit, Amet, Elit</p></article>
+    <article class="ent-card grad-b"><h3>Ipsum</h3><div class="ent-stats"><div><strong>5+</strong><p>lorem ipsum dolor</p></div><div><strong>700+</strong><p>sit amet elit</p></div></div><p class="ent-products">Lorem ipsum<br>Dolor, Sit, Amet, Elit</p></article>
+    <article class="ent-card grad-c"><h3>Dolor</h3><div class="ent-stats"><div><strong>600K+</strong><p>lorem ipsum</p></div><div><strong>1.8K</strong><p>dolor sit amet elit</p></div></div><p class="ent-products">Lorem ipsum<br>Dolor, Sit, Amet, Elit</p></article>
+    <article class="ent-card grad-d"><h3>Sit amet</h3><div class="ent-stats"><div><strong>100%</strong><p>lorem ipsum dolor sit</p></div><div><strong>&lt;3</strong><p>amet consectetur elit</p></div></div><p class="ent-products">Lorem ipsum<br>Dolor, Sit, Amet, Elit</p></article>
+  </div>
+
+  <h3 class="subhead">Lorem ipsum dolor sit amet consectetur</h3>
+  <div class="cols3">
+    <article><h4>Lorem ipsum.</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p><a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a></article>
+    <article><h4>Dolor sit amet.</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p><a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a></article>
+    <article><h4>Consectetur elit.</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p><a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a></article>
+  </div>
+</section>
+
+<!-- ============ PLATFORM ============ -->
+<section class="section band-light">
+  <div class="container">
+    <p class="eyebrow">Lorem ipsum</p>
+    <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+    <div class="platform-art" aria-hidden="true">
+      <span class="node">Lorem</span><i></i><span class="node hub big">ipsum</span><i></i><span class="node">dolor</span><i></i><span class="node">sit</span><i></i><span class="node">amet</span>
+    </div>
+    <div class="cols3">
+      <article><h4>Lorem ipsum dolor.</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p></article>
+      <article><h4>Sit amet elit.</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p></article>
+      <article><h4>Sed do eiusmod.</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section container" id="stories">
+  <div class="quotes">
+    <figure><blockquote>&ldquo;Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.&rdquo;</blockquote><figcaption><span class="avatar a1"></span><div><strong>Lorem Ipsum</strong><p>Dolor sit amet, Elit</p></div></figcaption><a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a></figure>
+    <figure><blockquote>&ldquo;Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim.&rdquo;</blockquote><figcaption><span class="avatar a2"></span><div><strong>Dolor Sit</strong><p>Amet consectetur, Elit</p></div></figcaption><a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a></figure>
+    <figure><blockquote>&ldquo;Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore.&rdquo;</blockquote><figcaption><span class="avatar a3"></span><div><strong>Amet Elit</strong><p>Sed do eiusmod, Tempor</p></div></figcaption><a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a></figure>
+    <figure><blockquote>&ldquo;Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna.&rdquo;</blockquote><figcaption><span class="avatar a4"></span><div><strong>Labore Magna</strong><p>Aliqua enim ad, Minim</p></div></figcaption><a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a></figure>
+  </div>
+</section>
+
+<!-- ============ DEVELOPERS / CODE ============ -->
+<section class="section band" id="developers">
+  <div class="container">
+    <p class="eyebrow light">Lorem ipsum</p>
+    <h2 class="white">Lorem ipsum dolor sit amet consectetur.</h2>
+    <p class="lede light">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    <div class="dev-grid">
+      <div class="code-window" aria-hidden="true">
+        <div class="code-head"><span></span><span></span><span></span><em>lorem.js</em></div>
+        <pre><code><span class="k">const</span> lorem = <span class="f">require</span>(<span class="s">'ipsum'</span>)(<span class="s">'dolor_sit_amet'</span>);
+
+<span class="k">const</span> elit = <span class="k">await</span> lorem.sed.<span class="f">create</span>({
+  eiusmod: <span class="n">2000</span>,
+  tempor: <span class="s">'incididunt'</span>,
+  labore: { dolore: <span class="s">'magna'</span> },
+});
+
+<span class="c">// Lorem ipsum dolor sit amet</span>
+<span class="k">if</span> (elit.aliqua === <span class="s">'enim'</span>) {
+  <span class="f">minim</span>(elit.veniam);
+}</code></pre>
+      </div>
+      <div class="dev-copy">
+        <article><h4 class="white">Lorem ipsum dolor.</h4><p class="light">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p></article>
+        <article><h4 class="white">Sit amet consectetur.</h4><p class="light">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p></article>
+        <div class="stats stats-dev">
+          <div><strong>500M+</strong><p>Lorem ipsum dolor sit</p></div>
+          <div><strong>10K+</strong><p>Lorem ipsum dolor amet</p></div>
+          <div><strong>150K+</strong><p>Lorem ipsum consectetur</p></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="subhead white">Lorem ipsum dolor sit amet</h3>
+    <p class="lede light">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <div class="cols3 dark-cols">
+      <article><h4 class="white">Lorem ipsum?</h4><p class="light">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p><a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a></article>
+      <article><h4 class="white">Dolor sit amet.</h4><p class="light">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p><a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a></article>
+      <article><h4 class="white">Consectetur elit.</h4><p class="light">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p><a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LETTER / BOOK ============ -->
+<section class="section container">
+  <div class="letter">
+    <div>
+      <h2>Lorem ipsum dolor $1.9T sit 2025.</h2>
+      <p class="lede">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam.</p>
+      <a class="btn btn-navy" href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a>
+    </div>
+    <div class="letter-art" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+  <div class="book">
+    <div class="book-cover" aria-hidden="true"><strong>Lorem</strong><span>ipsum dolor</span></div>
+    <div>
+      <p class="eyebrow">Lorem ipsum</p>
+      <h3>Lorem ipsum dolor sit amet.</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt:</p>
+      <a href="#cta">Lorem ipsum <span class="arrow">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section cta container" id="cta">
+  <div>
+    <h2>Lorem ipsum dolor?</h2>
+    <p class="lede">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+  </div>
+  <div class="cta-actions">
+    <a class="btn btn-blurple" href="#top">Lorem now <span class="arrow">&rarr;</span></a>
+    <a class="btn btn-ghost" href="#top">Lorem ipsum <span class="arrow">&rarr;</span></a>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container foot-grid">
+    <div class="foot-brand">
+      <a class="wordmark dark" href="#">stripe-clone</a>
+      <p><span class="flag" aria-hidden="true"></span> Lorem ipsum &nbsp;&middot;&nbsp; Dolor sit</p>
+      <p class="fine">&copy; 2026 Lorem ipsum dolor sit amet. Consectetur adipiscing elit sed do eiusmod.</p>
+    </div>
+    <nav><h5>Lorem</h5><a href="#">Ipsum dolor</a><a href="#">Sit amet</a><a href="#">Consectetur</a><a href="#">Adipiscing</a><a href="#">Elit sed</a><a href="#">Do eiusmod</a><a href="#">Tempor</a></nav>
+    <nav><h5>Ipsum</h5><a href="#">Dolor sit</a><a href="#">Amet elit</a><a href="#">Sed do</a><a href="#">Eiusmod</a><a href="#">Tempor in</a><a href="#">Labore</a><a href="#">Dolore</a></nav>
+    <nav><h5>Dolor</h5><a href="#">Sit amet</a><a href="#">Consectetur</a><a href="#">Adipiscing</a><a href="#">Elit sed</a><a href="#">Do eiusmod</a><a href="#">Tempor</a><a href="#">Incididunt</a></nav>
+    <nav><h5>Sit amet</h5><a href="#">Lorem ipsum</a><a href="#">Dolor sit</a><a href="#">Amet elit</a><a href="#">Sed do</a><a href="#">Eiusmod</a><a href="#">Tempor</a><a href="#">Labore</a></nav>
+  </div>
+  <div class="container foot-note">
+    <p>1 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    <p>Lorem ipsum dolor sit amet. This page is a layout study clone with placeholder copy, not affiliated with any payments company.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
