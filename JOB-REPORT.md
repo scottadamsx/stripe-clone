@@ -19,9 +19,11 @@ A standalone static site (index.html, style.css, script.js, no build step) recre
 All copy is lorem ipsum sized to match the real line counts. Numbers and stats stay as numbers. Wordmark reads "stripe-clone" and the footer states it is a layout study, not affiliated. No Stripe assets, logos, images, or copy were copied or hotlinked. Every visual is CSS or inline SVG.
 
 ## Where it lives
+- Live: https://scottadamsx.github.io/stripe-clone/ (GitHub Pages from main, deployed Dec 13, 2026, verified live at desktop and 390px mobile)
 - Local: ~/workspace/stripe-clone/
-- GitHub: scottadamsx/stripe-clone (see repo URL in the delivery message)
+- GitHub: https://github.com/scottadamsx/stripe-clone
 - Run it: open index.html, or `python3 -m http.server` in the folder.
+- Vercel note: Scott asked for it brought up live. Vercel was first choice, but the Vercel connector is not connected and there is no Vercel CLI login on this machine, so GitHub Pages is serving the same static files. To move it to Vercel: connect the Vercel connector, or import scottadamsx/stripe-clone in the Vercel dashboard (Add New, Project, Import Git Repository), framework preset Other, no build command, output directory root. If Deployment Protection is on for the team, set Project, Settings, Deployment Protection to None for production, or the public URL will sit behind a sign in wall.
 
 ## How it was verified
 - Served locally, screenshotted in headless Chromium at 1440px desktop and 390px mobile, full page both.
@@ -35,5 +37,5 @@ All copy is lorem ipsum sized to match the real line counts. Numbers and stats s
 - Typography is the system sans stack, close in feel to Stripe's custom font but not the same.
 - Hero headline wraps to 4 lines where the real one is tighter, a side effect of lorem ipsum word lengths.
 - Enterprise cards are gradient panels where the real page uses photos with an accordion interaction.
-- Not deployed to a public URL. Local and GitHub only, per the brief.
-- Verified in headless Chromium only. Not checked on Scott's actual phone.
+- Deployed Dec 13, 2026 to GitHub Pages (see Where it lives). Not on Vercel yet, connector not connected.
+- Verified in headless Chromium only, local and live. Not checked on Scott's actual phone.
